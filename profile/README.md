@@ -13,6 +13,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-@conectargente.gente-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/conectargente.gente)
 [![Facebook](https://img.shields.io/badge/Facebook-Conectargente_IA-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/conectargenteIA)
 [![Chat ao vivo](https://img.shields.io/badge/Chat_ao_vivo-no_site-0d9488?style=for-the-badge&logo=livechat&logoColor=white)](https://conectargente.com.br/)
+[![Blog](https://img.shields.io/badge/Blog-Automação_com_IA-4c1d95?style=for-the-badge&logo=rss&logoColor=white)](https://conectargente.github.io/blog/)
 [![E-mail](https://img.shields.io/badge/E--mail-solucoes@conectargente.com.br-5b21b6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:solucoes@conectargente.com.br)
 
 </div>
@@ -89,6 +90,7 @@ Solicite uma **demonstração gratuita**.
 | 🏛️ Diretoria | [diretoria@conectargente.com.br](mailto:diretoria@conectargente.com.br) |
 | 📸 Instagram | [@conectargente.gente](https://www.instagram.com/conectargente.gente) |
 | 👍 Facebook | [Conectargente IA](https://www.facebook.com/conectargenteIA) |
+| 📰 Blog | [conectargente.github.io/blog](https://conectargente.github.io/blog/) |
 | 🌐 Site | [conectargente.com.br](https://conectargente.com.br/) |
 | 💭 Chat ao vivo | [Abrir o site e clicar no balão de chat](https://conectargente.com.br/) |
 

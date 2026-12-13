@@ -11,6 +11,7 @@
 [![Site](https://img.shields.io/badge/site-conectargente.com.br-0d9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://conectargente.com.br/)
 [![WhatsApp Comercial](https://img.shields.io/badge/WhatsApp-Comercial-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5531996205625?text=Ol%C3%A1!%20Vim%20pelo%20GitHub%20e%20quero%20conhecer%20as%20solu%C3%A7%C3%B5es.)
 [![Instagram](https://img.shields.io/badge/Instagram-@conectargente.gente-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/conectargente.gente)
+[![Facebook](https://img.shields.io/badge/Facebook-Conectargente_IA-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/conectargenteIA)
 [![E-mail](https://img.shields.io/badge/E--mail-solucoes@conectargente.com.br-5b21b6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:solucoes@conectargente.com.br)
 
 </div>
@@ -76,11 +77,20 @@ Os códigos dos nossos clientes ficam em **repositórios privados**. Trabalhamos
 
 ## 🤝 Vamos automatizar o seu negócio?
 
-Solicite uma **demonstração gratuita**:
+Solicite uma **demonstração gratuita**.
 
-- 💬 WhatsApp Comercial: [31 99620-5625](https://wa.me/5531996205625)
-- ✉️ [solucoes@conectargente.com.br](mailto:solucoes@conectargente.com.br)
-- 🌐 [conectargente.com.br](https://conectargente.com.br/)
+| Canal | Contato |
+|---|---|
+| 💬 WhatsApp Comercial | [31 99620-5625](https://wa.me/5531996205625) |
+| 🎧 WhatsApp Atendimento | [31 99898-6963](https://wa.me/5531998986963) |
+| ✉️ Soluções e vendas | [solucoes@conectargente.com.br](mailto:solucoes@conectargente.com.br) |
+| 🛠️ Suporte técnico | [tecnico@conectargente.com.br](mailto:tecnico@conectargente.com.br) |
+| 🏛️ Diretoria | [diretoria@conectargente.com.br](mailto:diretoria@conectargente.com.br) |
+| 📸 Instagram | [@conectargente.gente](https://www.instagram.com/conectargente.gente) |
+| 👍 Facebook | [Conectargente IA](https://www.facebook.com/conectargenteIA) |
+| 🌐 Site | [conectargente.com.br](https://conectargente.com.br/) |
+
+**Central de Atendimento:** [Atendimento](https://conectargente.com.br/central-atendimento) · [Suporte Técnico](https://conectargente.com.br/suporte) · [Vendas e Planos](https://conectargente.com.br/vendas) · [Adm e Financeiro](https://conectargente.com.br/financeiro)
 
 ## 💡 Nossa filosofia
 

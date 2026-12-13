@@ -1,0 +1,29 @@
+name: Nova automação ou melhoria
+description: Proposta de automação nova ou melhoria em uma existente
+title: "[automação] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: Qual processo será automatizado ou melhorado e qual resultado se espera?
+    validations:
+      required: true
+  - type: input
+    id: cliente
+    attributes:
+      label: Segmento / solução
+      placeholder: "Ex.: farmácias (SOFIA), contábil (AudictPrevent)"
+  - type: textarea
+    id: criterio
+    attributes:
+      label: Critério de aceite
+      description: Como saberemos que está pronto?
+  - type: checkboxes
+    id: regras
+    attributes:
+      label: Regras
+      options:
+        - label: Contexto e código atual lidos e analisados antes de implementar
+        - label: Backup nominal previsto antes da implantação

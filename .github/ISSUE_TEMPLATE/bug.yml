@@ -1,0 +1,33 @@
+name: Problema em automação
+description: Algo parou ou está se comportando errado
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: sistema
+    attributes:
+      label: Sistema afetado
+      placeholder: "Ex.: SOFIA, relatório diário, suporte ativo"
+    validations:
+      required: true
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu
+      description: Descreva o problema. Não cole tokens, senhas nem dados de clientes.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que era esperado
+  - type: dropdown
+    id: impacto
+    attributes:
+      label: Impacto
+      options:
+        - "Produção parada"
+        - "Produção degradada"
+        - "Sem impacto em produção"
+    validations:
+      required: true

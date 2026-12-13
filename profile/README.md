@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://conectargente.com.br/static/img/Logo_nova_conectargente.jpeg" alt="ConectarGente" width="120" />
+<img src="https://raw.githubusercontent.com/conectargente/.github/main/assets/banner.svg" alt="ConectarGente: Automação Inteligente com IA" width="100%" />
 
 # Olá 👋, somos a ConectarGente 🚀🇧🇷
 
